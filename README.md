@@ -1,4 +1,4 @@
-# Genetik Algoritma ile Ders Çalışma Süresi Optimizasyonu
+# Genetik Algoritma ile Etüt Saati Planlama Optimizasyonu
 
 Bu proje, **Genetik Algoritma (GA)** kullanarak iki ders (Matematik ve Fen) için ayrılacak çalışma sürelerini optimize etmeyi amaçlamaktadır. Amaç, belirlenen kısıtlar altında başarı skorunu **maksimize etmektir**.
 
