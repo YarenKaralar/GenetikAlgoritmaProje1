@@ -1,0 +1,1 @@
+# GenetikAlgoritmaProje1
